@@ -1,76 +1,89 @@
+/* Fondo general */
 :host {
   display: block;
+  padding: 20px;
   min-height: 100vh;
-  padding: 30px 20px;
+
   background-image: url('/assets/fondos/Fondo2.jpg');
-  background-position: center;
   background-size: cover;
+  background-position: center;
   background-attachment: fixed;
-  box-sizing: border-box;
+
   font-family: 'Comic Sans MS', 'Arial Rounded MT Bold', sans-serif;
 }
 
+/* Título */
 h2 {
   text-align: center;
+  font-size: 2rem;
   color: #ffd90f;
   text-shadow: 2px 2px 2px #000;
-  margin-bottom: 20px;
-  font-size: 2.2rem;
+  margin-bottom: 30px;
 }
 
-/* Loading / error */
-.loading, .error, .empty {
-  max-width: 900px;
-  margin: 20px auto;
-  text-align: center;
-  color: #fff;
-  font-weight: bold;
-}
-
-/* Grid de fichas */
+/* Contenedor de cartas */
 .cards-container {
-  max-width: 1100px;
-  margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 18px;
-  align-items: start;
+  gap: 25px;
+  padding: 10px;
 }
 
-/* Tarjeta */
+/* Carta */
 .card {
-  background: rgba(0,0,0,0.6);
+  background: rgba(0, 0, 0, 0.6);
   border: 3px solid #ffd90f;
-  border-radius: 12px;
-  padding: 16px;
-  color: #ffd90f;
+  border-radius: 18px;
+  padding: 15px;
   cursor: pointer;
-  transition: transform 0.18s ease, background 0.18s ease;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.6);
-  min-height: 100px;
+  transition: 0.25s ease;
+  box-shadow: 0 0 12px #000;
   display: flex;
+  justify-content: center;
   align-items: center;
+
+  &:hover {
+    transform: scale(1.05);
+    background: #ffd90f;
+    color: #000;
+    box-shadow: 0 0 15px #000;
+  }
 }
 
-.card:focus {
-  outline: 3px solid rgba(255,217,15,0.6);
+/* Contenido de la carta */
+.card-content {
+  text-align: center;
 }
 
-.card:hover {
-  transform: translateY(-6px) scale(1.02);
-  background: rgba(255,217,15,0.95);
-  color: #000;
-}
-
-/* Contenido */
+/* Título del personaje */
 .card-title {
-  margin: 0 0 6px 0;
-  font-size: 1.15rem;
+  color: #ffd90f;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 2px #000;
 }
 
+/* Ajuste de la imagen */
+.card-content img {
+  width: 100%;
+  height: 220px;          /* Todas las imágenes misma altura */
+  object-fit: cover;      /* Recorta sin deformar */
+  border-radius: 10px;
+  border: 2px solid #000;
+  background: #fff;
+  margin-bottom: 10px;
+}
+
+/* Subtexto */
 .card-sub {
-  margin: 2px 0;
+  color: #fff;
   font-size: 0.9rem;
-  color: inherit;
-  opacity: 0.95;
+  margin: 2px 0 4px;
+  text-shadow: 1px 1px 2px #000;
+}
+
+/* Hover corrige estilos de texto también */
+.card:hover .card-title,
+.card:hover .card-sub {
+  color: #000;
 }

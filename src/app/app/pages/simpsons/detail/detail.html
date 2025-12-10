@@ -14,6 +14,7 @@
     <div class="detail-card">
 
       <h2 class="name">{{ character()!.name }}</h2>
+      <img src="https://cdn.thesimpsonsapi.com/500{{character()!.portrait_path}}" alt="card-image">
 
       <p><strong>Gender:</strong> {{ character()!.gender || 'Unknown' }}</p>
       <p><strong>Status:</strong> {{ character()!.status || 'Unknown' }}</p>

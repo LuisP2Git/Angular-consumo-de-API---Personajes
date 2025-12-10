@@ -1,75 +1,130 @@
-.simpsons-detail-page {
+/* Fondo general */
+:host {
+  display: block;
+  padding: 20px;
   min-height: 100vh;
-  padding: 2rem;
+
   background-image: url('/assets/fondos/Fondo2.jpg');
   background-size: cover;
   background-position: center;
-  background-repeat: no-repeat;
-  color: #fff;
+  background-attachment: fixed;
+
+  font-family: 'Comic Sans MS', 'Arial Rounded MT Bold', sans-serif;
 }
 
+/* Botón regresar */
 .back-btn {
-  background: #ffd900;
-  padding: 8px 16px;
-  border-radius: 6px;
-  margin-bottom: 1.5rem;
+  background: #ffd90f;
+  color: #000;
+  border: 2px solid #000;
+  padding: 10px 18px;
+  border-radius: 10px;
   font-weight: bold;
   cursor: pointer;
-  color: #000;
-  transition: 0.2s ease-in-out;
+  transition: 0.2s;
+  margin-bottom: 20px;
+  box-shadow: 3px 3px 0px #000;
 
   &:hover {
-    background: #ffea55;
+    transform: scale(1.05);
+    background: #ffe960;
   }
 }
 
-.detail-card {
-  max-width: 650px;
-  background: rgba(0, 0, 0, 0.55);
-  padding: 1.8rem;
-  border-radius: 12px;
-  margin: 0 auto;
-  backdrop-filter: blur(3px);
-}
-
-.detail-title {
-  font-size: 2.2rem;
-  text-align: center;
-  margin-bottom: 1rem;
-  color: #ffd900;
-}
-
-.detail-info {
-  font-size: 1.2rem;
-  line-height: 1.8rem;
-}
-
-.detail-info p {
-  margin: 8px 0;
-}
-
-.phrases-title {
-  margin-top: 1.4rem;
-  font-size: 1.4rem;
-  color: #ffe066;
-}
-
-.phrase-item {
-  margin-left: 1.4rem;
-  font-size: 1.1rem;
-}
-
-.loading {
-  text-align: center;
-  font-size: 1.4rem;
-  margin-top: 2rem;
-  color: white;
-  text-shadow: 2px 2px 4px #000;
-}
-
+/* Mensajes de loading / error */
+.loading,
 .error {
-  color: #ff4444;
-  font-size: 1.4rem;
-  font-weight: bold;
   text-align: center;
+  font-size: 1.3rem;
+  color: #fff;
+  text-shadow: 2px 2px 2px #000;
+}
+
+/* Tarjeta principal del personaje */
+.detail-card {
+  background: rgba(0, 0, 0, 0.65);
+  margin: 0 auto;
+  max-width: 550px;
+  padding: 25px;
+  border-radius: 20px;
+  border: 3px solid #ffd90f;
+  box-shadow: 0 0 20px #000;
+  color: #ffd90f;
+  text-align: center;
+
+  animation: fadeIn 0.4s ease-out;
+}
+
+/* Animación suave */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Nombre del personaje */
+.name {
+  font-size: 2.3rem;
+  margin-bottom: 15px;
+  text-shadow: 3px 3px 3px #000;
+}
+
+/* Imagen ajustada */
+.detail-card img {
+  width: 80%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 15px;
+  border: 3px solid #ffd90f;
+  margin-bottom: 15px;
+  box-shadow: 0 0 12px #000;
+}
+
+/* Datos del personaje */
+.detail-card p {
+  font-size: 1.2rem;
+  color: #fff;
+  margin: 8px 0;
+  text-shadow: 2px 2px 2px #000;
+
+  strong {
+    color: #ffd90f;
+  }
+}
+
+/* Sección de frases */
+.phrases {
+  margin-top: 25px;
+  text-align: left;
+
+  h3 {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    color: #ffd90f;
+    text-shadow: 2px 2px 2px #000;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  li {
+    background: rgba(0, 0, 0, 0.55);
+    border-left: 5px solid #ffd90f;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 1.1rem;
+    text-shadow: 1px 1px 2px #000;
+    transition: 0.2s;
+
+    &:hover {
+      background: #ffd90f;
+      color: #000;
+      transform: scale(1.03);
+      box-shadow: 0 0 10px #000;
+    }
+  }
 }
