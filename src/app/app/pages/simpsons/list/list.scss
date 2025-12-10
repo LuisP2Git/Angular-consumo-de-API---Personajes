@@ -1,0 +1,76 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  padding: 30px 20px;
+  background-image: url('/assets/fondos/Fondo2.jpg');
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  box-sizing: border-box;
+  font-family: 'Comic Sans MS', 'Arial Rounded MT Bold', sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #ffd90f;
+  text-shadow: 2px 2px 2px #000;
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+}
+
+/* Loading / error */
+.loading, .error, .empty {
+  max-width: 900px;
+  margin: 20px auto;
+  text-align: center;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Grid de fichas */
+.cards-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+/* Tarjeta */
+.card {
+  background: rgba(0,0,0,0.6);
+  border: 3px solid #ffd90f;
+  border-radius: 12px;
+  padding: 16px;
+  color: #ffd90f;
+  cursor: pointer;
+  transition: transform 0.18s ease, background 0.18s ease;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+}
+
+.card:focus {
+  outline: 3px solid rgba(255,217,15,0.6);
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  background: rgba(255,217,15,0.95);
+  color: #000;
+}
+
+/* Contenido */
+.card-title {
+  margin: 0 0 6px 0;
+  font-size: 1.15rem;
+}
+
+.card-sub {
+  margin: 2px 0;
+  font-size: 0.9rem;
+  color: inherit;
+  opacity: 0.95;
+}

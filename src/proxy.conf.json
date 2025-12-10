@@ -1,0 +1,8 @@
+{
+  "/simpsons-api": {
+    "target": "https://thesimpsonsapi.com",
+    "secure": true,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}

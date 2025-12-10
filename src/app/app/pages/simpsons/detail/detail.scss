@@ -1,0 +1,75 @@
+.simpsons-detail-page {
+  min-height: 100vh;
+  padding: 2rem;
+  background-image: url('/assets/fondos/Fondo2.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+
+.back-btn {
+  background: #ffd900;
+  padding: 8px 16px;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: #000;
+  transition: 0.2s ease-in-out;
+
+  &:hover {
+    background: #ffea55;
+  }
+}
+
+.detail-card {
+  max-width: 650px;
+  background: rgba(0, 0, 0, 0.55);
+  padding: 1.8rem;
+  border-radius: 12px;
+  margin: 0 auto;
+  backdrop-filter: blur(3px);
+}
+
+.detail-title {
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #ffd900;
+}
+
+.detail-info {
+  font-size: 1.2rem;
+  line-height: 1.8rem;
+}
+
+.detail-info p {
+  margin: 8px 0;
+}
+
+.phrases-title {
+  margin-top: 1.4rem;
+  font-size: 1.4rem;
+  color: #ffe066;
+}
+
+.phrase-item {
+  margin-left: 1.4rem;
+  font-size: 1.1rem;
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.4rem;
+  margin-top: 2rem;
+  color: white;
+  text-shadow: 2px 2px 4px #000;
+}
+
+.error {
+  color: #ff4444;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-align: center;
+}

@@ -1,0 +1,13 @@
+<h2 class="title">Dragon Ball Characters</h2>
+
+<div class="dragon-grid">
+  <div 
+    class="dragon-card"
+    *ngFor="let c of characters()"
+    [routerLink]="['/dragon', c.id]"
+  >
+    <img [src]="c.image" alt="{{ c.name }}">
+    <h3>{{ c.name }}</h3>
+    <p>Ki: {{ c.ki }}</p>
+  </div>
+</div>

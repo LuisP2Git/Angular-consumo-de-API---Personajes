@@ -1,0 +1,51 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background-image: url('/assets/fondos/Fondo3.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 20px;
+}
+
+.dragon-detail {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: #0a0f1a;
+  border: 2px solid #00eaff;
+  padding: 20px;
+  border-radius: 12px;
+  color: #00eaff;
+
+  img {
+    width: 260px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 0 15px #00eaffaa;
+  }
+
+  .info {
+    h1 {
+      margin-bottom: 12px;
+      color: #00eaff;
+      text-shadow: 0 0 10px #00eaff;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 16px;
+      background: #00eaff;
+      color: #0a0f1a;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background .2s;
+
+      &:hover {
+        background: #00cfe0;
+      }
+    }
+  }
+}

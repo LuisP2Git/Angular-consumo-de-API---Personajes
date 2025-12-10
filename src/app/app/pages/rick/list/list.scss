@@ -1,0 +1,45 @@
+.title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #0caa33;
+  text-shadow: 2px 2px #45eec9;
+}
+
+:host {
+  display: block;
+  min-height: 100vh;
+  background-image: url('/assets/fondos/Fondo1.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 20px;
+}
+
+.rick-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.2rem;
+}
+
+.rick-card {
+  background: #1e1e1e;
+  color: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease;
+  box-shadow: 0 0 10px #00ff9d33;
+
+  img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 10px;
+  }
+
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ff9d77;
+  }
+}

@@ -1,0 +1,27 @@
+<section class="simpsons-page">
+  <h2>Simpsons Characters</h2>
+
+  <div *ngIf="loading()" class="loading">Loading...</div>
+  <div *ngIf="error()" class="error">{{ error() }}</div>
+
+  <div class="cards-container" *ngIf="!loading() && characters().length">
+    <article
+      class="card"
+      *ngFor="let c of characters()"
+      (click)="goDetail(c.id)"
+      role="button"
+      tabindex="0"
+      (keydown.enter)="goDetail(c.id)"
+    >
+      <div class="card-content">
+        <h3 class="card-title">{{ c.name }}</h3>
+        <p class="card-sub">Occupation: {{ c.occupation || 'Unknown' }}</p>
+        <p class="card-sub">Gender: {{ c.gender || 'Unknown' }}</p>
+      </div>
+    </article>
+  </div>
+
+  <div *ngIf="!loading() && characters().length === 0 && !error()" class="empty">
+    No characters to show.
+  </div>
+</section>

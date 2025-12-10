@@ -1,0 +1,17 @@
+<div class="dragon-detail" *ngIf="character() as c">
+
+  <img [src]="c.image" alt="{{ c.name }}">
+
+  <div class="info">
+    <h1>{{ c.name }}</h1>
+
+    <p><strong>Race:</strong> {{ c.race }}</p>
+    <p><strong>Gender:</strong> {{ c.gender }}</p>
+    <p><strong>Description:</strong> {{ c.description }}</p>
+    <p><strong>Ki:</strong> {{ c.ki }}</p>
+    <p><strong>Max Ki:</strong> {{ c.maxKi }}</p>
+
+    <a class="btn" routerLink="/dragon">← Back</a>
+  </div>
+
+</div>

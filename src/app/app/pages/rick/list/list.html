@@ -1,0 +1,9 @@
+<h2 class="title">Rick & Morty Characters</h2>
+
+<div class="rick-grid">
+  <div class="rick-card" *ngFor="let c of characters()" [routerLink]="['/rick', c.id]">
+    <img [src]="c.image" alt="{{ c.name }}">
+    <h3>{{ c.name }}</h3>
+    <p>{{ c.species }}</p>
+  </div>
+</div>

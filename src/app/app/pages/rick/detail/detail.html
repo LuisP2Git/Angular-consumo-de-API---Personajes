@@ -1,0 +1,14 @@
+<div class="detail-container" *ngIf="character() as c">
+
+  <img [src]="c.image" alt="{{ c.name }}">
+
+  <div class="info">
+    <h1>{{ c.name }}</h1>
+    <p><strong>Status:</strong> {{ c.status }}</p>
+    <p><strong>Species:</strong> {{ c.species }}</p>
+    <p><strong>Gender:</strong> {{ c.gender }}</p>
+
+    <a class="btn" routerLink="/rick">← Volver</a>
+  </div>
+
+</div>
